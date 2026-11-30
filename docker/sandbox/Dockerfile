@@ -14,7 +14,7 @@
 # onto /root (its tool layout lives there); that folder is owned by `agent`.
 # Pinned by digest (the multi-arch index; docs/releases.md "Base images"): a rebuild
 # gets the same base until this line is changed on purpose (Dependabot proposes it).
-FROM debian:bookworm-slim@sha256:99c0b25c46d0214d5a2091092e7908907dcaecd6a962cde0ac700acee222b6f3
+FROM debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e
 
 ARG NODE_MAJOR=22
 ARG UV_VERSION=0.8.22

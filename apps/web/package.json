@@ -28,14 +28,14 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
-    "@types/node": "^24.19.2",
-    "@types/react": "^19.3.0",
+    "@types/node": "^24.19.4",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@types/three": "0.187.0",
     "axe-core": "4.13.0",
-    "eslint-config-next": "16.4.6",
+    "eslint-config-next": "16.5.0",
     "eslint-plugin-jsx-a11y": "6.10.2",
-    "lighthouse": "13.6.0",
+    "lighthouse": "13.7.0",
     "openapi-typescript": "7.13.0",
     "tailwindcss": "^4.3.5"
   }
